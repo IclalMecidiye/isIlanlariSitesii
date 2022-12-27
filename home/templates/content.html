@@ -1,10 +1,694 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
-</head>
-<body>
-$END$
-</body>
-</html>
+
+{% load static %}
+	<!-- start banner Area -->
+			<section class="banner-area relative" id="home">
+				<div class="overlay overlay-bg"></div>
+				<div class="container">
+					<div class="row fullscreen d-flex align-items-center justify-content-center">
+						<div class="banner-content col-lg-12">
+							<h1 class="text-white">
+								<span>1500+</span> YENİ YAYINLANAN İŞ
+							</h1>
+							<form action="search.html" class="serach-form-area">
+								<div class="row justify-content-center form-wrap">
+									<div class="col-lg-4 form-cols">
+										<input type="text" class="form-control" name="search" placeholder="what are you looging for?">
+									</div>
+									<div class="col-lg-3 form-cols">
+										<div class="default-select" id="default-selects">
+											<select>
+												<option value="1">ŞEHİR SEÇ</option>
+												<option value="2">ANKARA</option>
+												<option value="3">İSTANBUL</option>
+												<option value="4">İZMİR</option>
+												<option value="5">BURSA</option>
+											</select>
+										</div>
+									</div>
+									<div class="col-lg-3 form-cols">
+										<div class="default-select" id="default-selects2">
+											<select>
+												<option value="1">KATEGORİLER</option>
+												<option value="2">SAĞLIK </option>
+												<option value="3">YÖNETİM</option>
+												<option value="4">HİZMET VE SATIŞ</option>
+												<option value="5">EĞİTİM</option>
+											</select>
+										</div>
+									</div>
+									<div class="col-lg-2 form-cols">
+									    <button type="button" class="btn btn-info">
+									      <span class="lnr lnr-magnifier"></span> ARA
+									    </button>
+									</div>
+								</div>
+							</form>
+							<p class="text-white"> <span>Search by tags:</span> Technology, Business, Consulting, IT Company, Design, Development</p>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- End banner Area -->
+
+			<!-- Start features Area -->
+			<section class="features-area">
+				<div class="container">
+					<div class="row">
+						<div class="col-lg-3 col-md-6">
+							<div class="single-feature">
+								<h4>Arama</h4>
+								<p>
+									Basit filtreleme ve yönetim araçlarımızla adayları hem masaüstü hem de mobil cihazlarda kolayca inceleyin ve önceliklendirin. Uyumlu olanları değerlendirin ve sohbet başlatmak için iletişime geçin.
+								</p>
+							</div>
+						</div>
+						<div class="col-lg-3 col-md-6">
+							<div class="single-feature">
+								<h4>Uygulama</h4>
+								<p>
+									Şirketler ve personel firmaları, daha geniş bir yüksek nitelikli aday havuzunu çekmek için işe alma çabalarının kapsamını genişletmek için iş arama sitelerini kullanır.
+								</p>
+							</div>
+						</div>
+						<div class="col-lg-3 col-md-6">
+							<div class="single-feature">
+								<h4>Güvenlik</h4>
+								<p>
+									Dinamik fiyatlandırma, işe aldığınız role göre belirlenir, bu nedenle her zaman sabit bir ücret değil, piyasa ücreti verilir.
+								</p>
+							</div>
+						</div>
+						<div class="col-lg-3 col-md-6">
+							<div class="single-feature">
+								<h4>İnceleyin ve Derecelendirin</h4>
+								<p>
+									İlanlar geldikçe hepsini tek bir yerde görmek ve organize etmek kolaydır. Enerjinizi odaklamak ve en iyi adaylara ulaşmak için adaylarınızı filtreleyin, sıralayın ve derecelendirin.
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- End features Area -->
+
+			<!-- Start popular-post Area -->
+			<section class="popular-post-area pt-100">
+				<div class="container">
+					<div class="row align-items-center">
+						<div class="active-popular-post-carusel">
+							<div class="single-popular-post d-flex flex-row">
+								<div class="thumb">
+									<img class="img-fluid" src="{%static 'img/p1.png'%}" alt="">
+									<a class="btns text-uppercase" href="#">view job post</a>
+								</div>
+								<div class="details">
+									<a href="#"><h4>Web Geliştirme Uzmanı</h4></a>
+									<h6>İSTANBUL</h6>
+									<p>
+										A Full Stack Developer produces scalable software solutions. Will be part of a cross-functional team responsible for the full software development life cycle, from conception to deployment. A Full Stack Developer should be comfortable with front-end and back-end coding languages, development frameworks, and third-party libraries. Should also be a team player with a knack for visual design and utility.
+									</p>
+								</div>
+							</div>
+							<div class="single-popular-post d-flex flex-row">
+								<div class="thumb">
+									<img src="{%static 'img/p2.png'%}" alt="">
+									<a class="btns text-uppercase" href="#">view job post</a>
+								</div>
+								<div class="details">
+									<a href="#"><h4>Veri Tabanı Yöneticisi</h4></a>
+									<h6>Sakarya Elektrik Dağıtım A.Ş. Sedaş</h6>
+									<p>
+										Oracle 12c, Exadata, Oracle RAC, ASM, Data Guard konularında bilgi sahibi, SQL, PL/ SQL yazılım dillerinde ve SQL Server veri tabanları yönetimi alanlarında bilgi sahibi
+									</p>
+								</div>
+							</div>
+							<div class="single-popular-post d-flex flex-row">
+								<div class="thumb">
+									<img src="{%static 'img/p1.png'%}" alt="">
+									<a class="btns text-uppercase" href="#">view job post</a>
+								</div>
+								<div class="details">
+									<a href="#"><h4>Sistem Destek Uzmanı</h4></a>
+									<h6>BURSA</h6>
+									<p>
+										Python yazılım dili tecrübesi olan (Django, flask, streamlit, pyQt5, vb.), Object Detection, Image Classification, KeyPoint Detection projeleri geliştirmiş, Docker ve Kubernetes bilgisi olan, Nvidia Jetson, Linux cihazlarda yetkin,
+
+									</p>
+								</div>
+							</div>
+							<div class="single-popular-post d-flex flex-row">
+								<div class="thumb">
+									<img src="{%static 'img/p2.png'%}" alt="">
+									<a class="btns text-uppercase" href="#">view job post</a>
+								</div>
+								<div class="details">
+									<a href="#"><h4>Ağ ve Siber Güvenlik Uzmanı</h4></a>
+									<h6>ANKARA </h6>
+									<p>
+										  Security (Firewall, VPN, DNS, VOIP, NGFW, IPS), Routing & Switching (TCP/IP, LAN & WAN teknolojileri), Wireless , alanlarında en az 2 yıl deneyimli,Switching ve routing konularını bilen, veri merkezi switch yönetimi, kablolu ve kablosuz ağ altyapısı yönetimi
+									</p>
+								</div>
+							</div>
+							<div class="single-popular-post d-flex flex-row">
+								<div class="thumb">
+									<img src="{%static 'img/p1.png'%}" alt="">
+									<a class="btns text-uppercase" href="#">view job post</a>
+								</div>
+								<div class="details">
+									<a href="#"><h4>Yapay Zeka Mühendisi</h4></a>
+									<h6>SAKARYA / ARİFİYE</h6>
+									<p>
+										University degree in Electrical & Electronics Engineering, Mechatronic Engineering or Computer Engineering. Willing to develop AI (artificial intelligence) and IoT (internet of things) solutions to contribute production efficiency and method improvements at mass production processes Capable of python, machine learning & deep learning algorithms & methods Excellent communication & interpersonal skills,
+									</p>
+								</div>
+							</div>
+							<div class="single-popular-post d-flex flex-row">
+								<div class="thumb">
+									<img src="{%static 'img/p2.png'%}" alt="">
+									<a class="btns text-uppercase" href="#">view job post</a>
+								</div>
+								<div class="details">
+									<a href="#"><h4>Yazılım / Uygulama Geliştirme Uzmanı</h4></a>
+									<h6>İSTANBUL(Asya)</h6>
+									<p>
+
+                                            ASP.Net geliştirme alanında tecrübe sahibi (C#, .NET Framework, .NET Core, MVC), , en az 3 yıl deneyimli, Object oriented  programlama konusunda en az 3 yıl deneyimli MSSQL ile çalışmış, T-SQL sorguları konusunda deneyimli, MSSQL, Elastic Search, Mongo DB veritabanı yapılarına aşina
+
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- End popular-post Area -->
+
+			<!-- Start feature-cat Area -->
+			<section class="feature-cat-area pt-100" id="category">
+				<div class="container">
+					<div class="row d-flex justify-content-center">
+						<div class="menu-content pb-60 col-lg-10">
+							<div class="title text-center">
+								<h1 class="mb-10">Öne Çıkan İş Kategorileri</h1>
+								<p>Who are in extremely love with eco friendly system.</p>
+							</div>
+						</div>
+					</div>
+					<div class="row">
+						<div class="col-lg-2 col-md-4 col-sm-6">
+							<div class="single-fcat">
+								<a href="{% url 'category' %}">
+									<img src="{%static 'img/o1.png'%}" alt="">
+								</a>
+								<p>Muhasebe</p>
+							</div>
+						</div>
+						<div class="col-lg-2 col-md-4 col-sm-6">
+							<div class="single-fcat">
+								<a href="{% url 'category' %}">
+									<img src="{%static 'img/o2.png'%}" alt="">
+								</a>
+								<p>Gelişme</p>
+							</div>
+						</div>
+						<div class="col-lg-2 col-md-4 col-sm-6">
+							<div class="single-fcat">
+								<a href="{% url 'category' %}">
+									<img src="{%static 'img/o3.png'%}" alt="">
+								</a>
+								<p>Teknoloji</p>
+							</div>
+						</div>
+						<div class="col-lg-2 col-md-4 col-sm-6">
+							<div class="single-fcat">
+								<a href="{% url 'category' %}">
+									<img src="{%static 'img/o4.png'%}" alt="">
+								</a>
+								<p>Medya & Haberler</p>
+							</div>
+						</div>
+						<div class="col-lg-2 col-md-4 col-sm-6">
+							<div class="single-fcat">
+								<a href="{% url 'category' %}">
+									<img src="{%static 'img/o5.png'%}" alt="">
+								</a>
+								<p>Tıbbi</p>
+							</div>
+						</div>
+						<div class="col-lg-2 col-md-4 col-sm-6">
+							<div class="single-fcat">
+								<a href="{% url 'category' %}">
+									<img src="{%static 'img/o6.png'%}" alt="">
+								</a>
+								<p>Yönetim</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- End feature-cat Area -->
+
+			<!-- Start post Area -->
+			<section class="post-area section-gap">
+				<div class="container">
+					<div class="row justify-content-center d-flex">
+						<div class="col-lg-8 post-list">
+							<ul class="cat-list">
+								<li><a href="#">Recent</a></li>
+								<li><a href="#">Full Time</a></li>
+								<li><a href="#">Intern</a></li>
+								<li><a href="#">part Time</a></li>
+							</ul>
+							<div class="single-post d-flex flex-row">
+								<div class="thumb">
+									<img src="{%static 'img/post.png'%}" alt="">
+									<ul class="tags">
+										<li>
+											<a href="#">SQL</a>
+										</li>
+										<li>
+											<a href="#">Bash/Perl</a>
+										</li>
+										<li>
+											<a href="#">Mongodb</a>
+										</li>
+									</ul>
+								</div>
+								<div class="details">
+									<div class="title d-flex flex-row justify-content-between">
+										<div class="titles">
+											<a href="single"><h4>Oracle Veritabanı Uzmanlığı (DBA)</h4></a>
+											<h6> Database Administration I ve Database Administration II </h6>
+										</div>
+										<ul class="btns">
+											<li><a href="#"><span class="lnr lnr-heart"></span></a></li>
+											<li><a href="#">Apply</a></li>
+										</ul>
+									</div>
+									<p>
+
+                                        Mongodb, PostgreSQL, MySQL veritabanları konusunda tecrübe sahibi,
+                                        Bigdata mimarisi ve yönetimi konularına hakim,
+                                        HA (Dataguard/AlwaysOn) konularına hakim,
+                                        İyi derecede  İngilizce bilen,
+									</p>
+									<h5> Full time</h5>
+									<p class="address"><span class="lnr lnr-map"></span>Brixton , London ,UK</p>
+									<p class="address"><span class="lnr lnr-database"></span> 25k - 35k</p>
+								</div>
+							</div>
+							<div class="single-post d-flex flex-row">
+								<div class="thumb">
+									<img src="{%static 'img/post.png'%}" alt="">
+									<ul class="tags">
+										<li>
+											<a href="#">HTML</a>
+										</li>
+										<li>
+											<a href="#">CSS</a>
+										</li>
+										<li>
+											<a href="#">JAVASCRİPT</a>
+										</li>
+									</ul>
+								</div>
+								<div class="details">
+									<div class="title d-flex flex-row justify-content-between">
+										<div class="titles">
+											<a href="single"><h4>.Net Yazılım Uzmanı</h4></a>
+											<h6></h6>
+										</div>
+										<ul class="btns">
+											<li><a href="#"><span class="lnr lnr-heart"></span></a></li>
+											<li><a href="#">Apply</a></li>
+										</ul>
+									</div>
+									<p>
+										ASP.NET, .NET Core, C #, MVC, Windows Service Applications  ve SQL, Telerik Kendo
+									</p>
+									<h5> Full time</h5>
+									<p class="address"><span class="lnr lnr-map"></span> Los Angeles,California,USA</p>
+									<p class="address"><span class="lnr lnr-database"></span> 10k - 15k</p>
+								</div>
+							</div>
+							<div class="single-post d-flex flex-row">
+								<div class="thumb">
+									<img src="{%static 'img/post.png'%}" alt="">
+									<ul class="tags">
+										<li>
+											<a href="#">STM</a>
+										</li>
+										<li>
+											<a href="#"> NXP</a>
+										</li>
+										<li>
+											<a href="#">Renesas</a>
+										</li>
+									</ul>
+								</div>
+								<div class="details">
+									<div class="title d-flex flex-row justify-content-between">
+										<div class="titles">
+											<a href="single"><h4>Gömülü Yazılım Mühendisi</h4></a>
+											<h6>USB, CAN, UART/USART, I2C, SPI, ETHERNET</h6>
+										</div>
+										<ul class="btns">
+											<li><a href="#"><span class="lnr lnr-heart"></span></a></li>
+											<li><a href="#">Apply</a></li>
+										</ul>
+									</div>
+									<p>
+										Ar-Ge biriminde gömülü yazılım projelerinde ARM tabanlı STM MCU’lar üzerinde ve ESP32 MCUları üzerinde proje gelitşirme çalışmaları yapılacaktır.
+									</p>
+									<h5> Full time</h5>
+									<p class="address"><span class="lnr lnr-map"></span> İstanbul(Avr.)</p>
+									<p class="address"><span class="lnr lnr-database"></span> 15k - 25k</p>
+								</div>
+							</div>
+							<div class="single-post d-flex flex-row">
+								<div class="thumb">
+									<img src="{%static 'img/post.png'%}" alt="">
+									<ul class="tags">
+										<li>
+											<a href="#">Art</a>
+										</li>
+										<li>
+											<a href="#">Media</a>
+										</li>
+										<li>
+											<a href="#">Design</a>
+										</li>
+									</ul>
+								</div>
+								<div class="details">
+									<div class="title d-flex flex-row justify-content-between">
+										<div class="titles">
+											<a href="single"><h4>Creative Art Designer</h4></a>
+											<h6>Premium Labels Limited</h6>
+										</div>
+										<ul class="btns">
+											<li><a href="#"><span class="lnr lnr-heart"></span></a></li>
+											<li><a href="#">Apply</a></li>
+										</ul>
+									</div>
+									<p>
+										Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod temporinc ididunt ut dolore magna aliqua.
+									</p>
+									<h5>Job Nature: Full time</h5>
+									<p class="address"><span class="lnr lnr-map"></span> 56/8, Panthapath Dhanmondi Dhaka</p>
+									<p class="address"><span class="lnr lnr-database"></span> 15k - 25k</p>
+								</div>
+							</div>
+							<div class="single-post d-flex flex-row">
+								<div class="thumb">
+									<img src="{%static 'img/post.png'%}" alt="">
+									<ul class="tags">
+										<li>
+											<a href="#">Art</a>
+										</li>
+										<li>
+											<a href="#">Media</a>
+										</li>
+										<li>
+											<a href="#">Design</a>
+										</li>
+									</ul>
+								</div>
+								<div class="details">
+									<div class="title d-flex flex-row justify-content-between">
+										<div class="titles">
+											<a href="single"><h4>Creative Art Designer</h4></a>
+											<h6>Premium Labels Limited</h6>
+										</div>
+										<ul class="btns">
+											<li><a href="#"><span class="lnr lnr-heart"></span></a></li>
+											<li><a href="#">Apply</a></li>
+										</ul>
+									</div>
+									<p>
+										Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod temporinc ididunt ut dolore magna aliqua.
+									</p>
+									<h5>Job Nature: Full time</h5>
+									<p class="address"><span class="lnr lnr-map"></span> 56/8, Panthapath Dhanmondi Dhaka</p>
+									<p class="address"><span class="lnr lnr-database"></span> 15k - 25k</p>
+								</div>
+							</div>
+							<div class="single-post d-flex flex-row">
+								<div class="thumb">
+									<img src="{%static 'img/post.png'%}" alt="">
+									<ul class="tags">
+										<li>
+											<a href="#">Art</a>
+										</li>
+										<li>
+											<a href="#">Media</a>
+										</li>
+										<li>
+											<a href="#">Design</a>
+										</li>
+
+									</ul>
+								</div>
+								<div class="details">
+									<div class="title d-flex flex-row justify-content-between">
+										<div class="titles">
+											<a href="single"><h4>Creative Art Designer</h4></a>
+											<h6>Premium Labels Limited</h6>
+										</div>
+										<ul class="btns">
+											<li><a href="#"><span class="lnr lnr-heart"></span></a></li>
+											<li><a href="#">Apply</a></li>
+										</ul>
+									</div>
+									<p>
+										Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod temporinc ididunt ut dolore magna aliqua.
+									</p>
+									<h5>Job Nature: Full time</h5>
+									<p class="address"><span class="lnr lnr-map"></span> 56/8, Panthapath Dhanmondi Dhaka</p>
+									<p class="address"><span class="lnr lnr-database"></span> 15k - 25k</p>
+								</div>
+							</div>
+							<div class="single-post d-flex flex-row">
+								<div class="thumb">
+									<img src="{%static 'img/post.png'%}" alt="">
+									<ul class="tags">
+										<li>
+											<a href="#">Art</a>
+										</li>
+										<li>
+											<a href="#">Media</a>
+										</li>
+										<li>
+											<a href="#">Design</a>
+										</li>
+									</ul>
+								</div>
+								<div class="details">
+									<div class="title d-flex flex-row justify-content-between">
+										<div class="titles">
+											<a href="single"><h4>Creative Art Designer</h4></a>
+											<h6>Premium Labels Limited</h6>
+										</div>
+										<ul class="btns">
+											<li><a href="#"><span class="lnr lnr-heart"></span></a></li>
+											<li><a href="#">Apply</a></li>
+										</ul>
+									</div>
+									<p>
+										Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod temporinc ididunt ut dolore magna aliqua.
+									</p>
+									<h5>Job Nature: Full time</h5>
+									<p class="address"><span class="lnr lnr-map"></span> 56/8, Panthapath Dhanmondi Dhaka</p>
+									<p class="address"><span class="lnr lnr-database"></span> 15k - 25k</p>
+								</div>
+							</div>
+
+							<a class="text-uppercase loadmore-btn mx-auto d-block" href="{% url 'category' %}"> Daha fazla iş ilanı yükle </a>
+
+						</div>
+						<div class="col-lg-4 sidebar" >
+							<div class="single-slidebar">
+								<h4>Jobs by Location</h4>
+								<ul class="cat-list">
+									<li><a class="justify-content-between d-flex" href="{% url 'category' %}"><p>New York</p><span>37</span></a></li>
+									<li><a class="justify-content-between d-flex" href="{% url 'category' %}"><p>Park Montana</p><span>57</span></a></li>
+									<li><a class="justify-content-between d-flex" href="{% url 'category' %}"><p>Atlanta</p><span>33</span></a></li>
+									<li><a class="justify-content-between d-flex" href="{% url 'category' %}"><p>Arizona</p><span>36</span></a></li>
+									<li><a class="justify-content-between d-flex" href="{% url 'category' %}"><p>Florida</p><span>47</span></a></li>
+									<li><a class="justify-content-between d-flex" href="{% url 'category' %}"><p>Rocky Beach</p><span>27</span></a></li>
+									<li><a class="justify-content-between d-flex" href="{% url 'category' %}"><p>Chicago</p><span>17</span></a></li>
+								</ul>
+							</div>
+
+							<div class="single-slidebar">
+								<h4>Top rated job posts</h4>
+								<div class="active-relatedjob-carusel">
+									<div class="single-rated">
+										<img class="img-fluid" src="{%static 'img/r1.jpg'%}" alt="">
+										<a href="single"><h4>Product Manager</h4></a>
+										<h6>Insider</h6>
+										<p>
+											Hi there! We are Insider, a B2B SaaS company that drives growth for its clients around the world. How are we achieving this? We are connecting data across channels, predicting future behavior with AI, and individualizing experiences from a single platform with the fastest time to value.
+										</p>
+										<h5>Full time</h5>
+										<p class="address"><span class="lnr lnr-map"></span> 56/8, Panthapath Dhanmondi Dhaka</p>
+										<p class="address"><span class="lnr lnr-database"></span> 15k - 25k</p>
+										<a href="#" class="btns text-uppercase">Apply job</a>
+									</div>
+									<div class="single-rated">
+										<img class="img-fluid" src="{%static 'img/r1.jpg'%}" alt="">
+										<a href="single"><h4>Techstars - SAP Young Talent Program</h4></a>
+										<h6>Solvia Yazılım Danışmanlık</h6>
+										<p>
+											In the field of SAP Software Solutions and Consultancy, as Solvia Digital Solutions, we are one of the SAP gold partners that provide unique and innovative solutions to our customers in various sectors by providing SAP implementation in domestic and foreign projects. In January 2019, we associated with Döhler. After this association, we improve and globalize together.
+										</p>
+										<h5> Full time</h5>
+										<p class="address"><span class="lnr lnr-map"></span> İstanbul(Asya)/Kadıköy</p>
+										<p class="address"><span class="lnr lnr-database"></span> 20k - 25k</p>
+										<a href="#" class="btns text-uppercase">Apply job</a>
+									</div>
+									<div class="single-rated">
+										<img class="img-fluid" src="{%static 'img/r1.jpg'%}" alt="">
+										<a href="single"><h4>Creative Art Designer</h4></a>
+										<h6>Premium Labels Limited</h6>
+										<p>
+											Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod temporinc ididunt ut dolore magna aliqua.
+										</p>
+										<h5>Job Nature: Full time</h5>
+										<p class="address"><span class="lnr lnr-map"></span> 56/8, Panthapath Dhanmondi Dhaka</p>
+										<p class="address"><span class="lnr lnr-database"></span> 15k - 25k</p>
+										<a href="#" class="btns text-uppercase">Apply job</a>
+									</div>
+								</div>
+							</div>
+
+							<div class="single-slidebar">
+								<h4>Jobs by Category</h4>
+								<ul class="cat-list">
+									<li><a class="justify-content-between d-flex" href="{% url 'category' %}"><p>Technology</p><span>37</span></a></li>
+									<li><a class="justify-content-between d-flex" href="{% url 'category' %}"><p>Media & News</p><span>57</span></a></li>
+									<li><a class="justify-content-between d-flex" href="{% url 'category' %}"><p>Goverment</p><span>33</span></a></li>
+									<li><a class="justify-content-between d-flex" href="{% url 'category' %}"><p>Medical</p><span>36</span></a></li>
+									<li><a class="justify-content-between d-flex" href="{% url 'category' %}"><p>Restaurants</p><span>47</span></a></li>
+									<li><a class="justify-content-between d-flex" href="{% url 'category' %}"><p>Developer</p><span>27</span></a></li>
+									<li><a class="justify-content-between d-flex" href="{% url 'category' %}"><p>Accounting</p><span>17</span></a></li>
+								</ul>
+							</div>
+
+							<div class="single-slidebar">
+								<h4>Carrer Advice Blog</h4>
+								<div class="blog-list">
+									<div class="single-blog " style="background:#000 url(img/blog1.jpg);">
+										<a href="single"><h4>Home Audio Recording <br>
+										For Everyone</h4></a>
+										<div class="meta justify-content-between d-flex">
+											<p>
+												02 Hours ago
+											</p>
+											<p>
+												<span class="lnr lnr-heart"></span>
+												06
+												 <span class="lnr lnr-bubble"></span>
+												02
+											</p>
+										</div>
+									</div>
+									<div class="single-blog " style="background:#000 url(img/blog2.jpg);">
+										<a href="single"><h4>Home Audio Recording <br>
+										For Everyone</h4></a>
+										<div class="meta justify-content-between d-flex">
+											<p>
+												02 Hours ago
+											</p>
+											<p>
+												<span class="lnr lnr-heart"></span>
+												06
+												 <span class="lnr lnr-bubble"></span>
+												02
+											</p>
+										</div>
+									</div>
+									<div class="single-blog " style="background:#000 url(img/blog1.jpg);">
+										<a href="single"><h4>Home Audio Recording <br>
+										For Everyone</h4></a>
+										<div class="meta justify-content-between d-flex">
+											<p>
+												02 Hours ago
+											</p>
+											<p>
+												<span class="lnr lnr-heart"></span>
+												06
+												 <span class="lnr lnr-bubble"></span>
+												02
+											</p>
+										</div>
+									</div>
+								</div>
+							</div>
+
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- End post Area -->
+
+
+			<!-- Start callto-action Area -->
+			<section class="callto-action-area section-gap" id="join">
+				<div class="container">
+					<div class="row d-flex justify-content-center">
+						<div class="menu-content col-lg-9">
+							<div class="title text-center">
+								<h1 class="mb-10 text-white">Bize Katılın</h1>
+								<p class="text-white">Bakım, teknik destek ve işletim desteği hizmetleri, Müşterilerimizin tercihlerine göre, uzaktan bağlantı, telefonla destek, yerinde uzman bulundurma ya da çağrı üzerine uzman görevlendirme (uzman/gün) yöntemleriyle verilebilmektedir.</p>
+								<a class="primary-btn" href="#">I am a Candidate</a>
+								<a class="primary-btn" href="#">Request Free Demo</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- End calto-action Area -->
+
+			<!-- Start download Area -->
+			<section class="download-area section-gap" id="app">
+				<div class="container">
+					<div class="row">
+						<div class="col-lg-6 download-left">
+							<img class="img-fluid" src="{%static 'img/d1.png'%}" alt="">
+						</div>
+						<div class="col-lg-6 download-right">
+							<h1>Download the <br>
+							Job Listing App Today!</h1>
+							<p class="subs">
+								It won’t be a bigger problem to find one video game lover in your neighbor. Since the introduction of Virtual Game, it has been achieving great heights so far as its popularity and technological advancement are concerned.
+							</p>
+							<div class="d-flex flex-row">
+								<div class="buttons">
+									<i class="fa fa-apple" aria-hidden="true"></i>
+									<div class="desc">
+										<a href="#">
+											<p>
+												<span>Available</span> <br>
+												on App Store
+											</p>
+										</a>
+									</div>
+								</div>
+								<div class="buttons">
+									<i class="fa fa-android" aria-hidden="true"></i>
+									<div class="desc">
+										<a href="#">
+											<p>
+												<span>Available</span> <br>
+												on Play Store
+											</p>
+										</a>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- End download Area -->

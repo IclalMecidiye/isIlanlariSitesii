@@ -1,10 +1,27 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
-</head>
-<body>
-$END$
-</body>
-</html>
+
+			  <header id="header" id="home">
+			    <div class="container">
+                    <div id="logo">
+                        <a href="{% url 'index' %}"><img src="img/logo.png" alt="" title="" /></a>
+                    </div>
+                    <ul class="nav-menu">
+                        <li class="menu-active"><a href="{% url 'index' %}">Anasayfa</a></li>
+                        <li><a href="{% url 'about_us' %}">Hakkımızda</a></li>
+                        <li><a href="{% url 'category' %}">Kategori</a></li>
+                        <li><a href="price">Price</a></li>
+                        <li><a href="{% url 'blog_home' %}">Blog</a></li>
+                        <li><a href="{% url 'contact' %}">İletişim</a></li>
+                        <li class="menu-has-children"><a href="">Pages</a>
+                            <ul>
+                                <li><a href="elements">elements</a></li>
+                                <li><a href="search">search</a></li>
+                                <li><a href="{% url 'single' %}">single</a></li>
+                            </ul>
+                        </li>
+
+                        <li><a class="ticker-btn" href="#">Signup</a></li>
+                        <li><a class="ticker-btn" href="#">Login</a></li>
+                    </ul>
+                    <!-- #nav-menu-container -->
+                </div>
+			  </header><!-- #header -->

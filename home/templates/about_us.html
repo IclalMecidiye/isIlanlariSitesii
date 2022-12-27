@@ -1,4 +1,7 @@
+
 {%  extends "homebase.html" %}
+{% load static %}
+
 
 {% block title %} {{ setting.title}} {% endblock %}
 
@@ -20,7 +23,7 @@
 							<h1 class="text-white">
 								HAKKIMIZDA
 							</h1>
-							<p class="text-white link-nav"><a href="index.html">Home </a>  <span class="lnr lnr-arrow-right"></span>  <a href="about-us.html"> About Us</a></p>
+							<p class="text-white link-nav"><a href="{% url 'index' %}">Anasayfa </a>  <span class="lnr lnr-arrow-right"></span>  <a href="{% url 'about_us' %}"> Hakkımızda </a></p>
 						</div>
 					</div>
 				</div>
@@ -32,7 +35,7 @@
 				<div class="container">
 					<div class="row d-flex justify-content-center">
 						<div class="col-md-8 pb-40 header-text">
-							<h1>Why Choose Us</h1>
+							<h1>Job Listing</h1>
 							<p>
 								Who are in extremely love with eco friendly system.
 							</p>
@@ -41,50 +44,50 @@
 					<div class="row">
 						<div class="col-lg-4 col-md-6">
 							<div class="single-service">
-								<h4><span class="lnr lnr-user"></span>Expert Technicians</h4>
+								<h4><span class="lnr lnr-user"></span>UZMAN TEKNİSYENLER</h4>
 								<p>
-									Usage of the Internet is becoming more common due to rapid advancement of technology and power.
+									Hızla gelişen teknoloji ve güç sayesinde internet kullanımı giderek yaygınlaşmaktadır.
 								</p>
 							</div>
 						</div>
 						<div class="col-lg-4 col-md-6">
 							<div class="single-service">
-								<h4><span class="lnr lnr-license"></span>Professional Service</h4>
+								<h4><span class="lnr lnr-license"></span>Profesyonel Hizmet</h4>
 								<p>
-									Usage of the Internet is becoming more common due to rapid advancement of technology and power.
+									Sizinle ve iş ortaklarımızla güven ve karşılıklı yarara dayalı güçlü sürekli ilişki kurma azmindeyiz. Etkin ve teknolojik çözümler üretmek için yenilikleri sürekli takip ederek, sana beklentilerinin üzerinde hizmet ve ürün sunmak gayreti içerisindeyiz.
 								</p>
 							</div>
 						</div>
 						<div class="col-lg-4 col-md-6">
 							<div class="single-service">
-								<h4><span class="lnr lnr-phone"></span>Great Support</h4>
+								<h4><span class="lnr lnr-phone"></span>Destek</h4>
 								<p>
-									Usage of the Internet is becoming more common due to rapid advancement of technology and power.
+									Binlerce stajyer öğrenciye yer vermiş, liseden başlayarak eğitim süreleri boyunca Genç Nesil’e bilişim sektöründe başarılı olmaları için rehber olmuştur.
 								</p>
 							</div>
 						</div>
 						<div class="col-lg-4 col-md-6">
 							<div class="single-service">
-								<h4><span class="lnr lnr-rocket"></span>Technical Skills</h4>
+								<h4><span class="lnr lnr-rocket"></span>Teknik Beceriler</h4>
 								<p>
-									Usage of the Internet is becoming more common due to rapid advancement of technology and power.
+                                    Müşterileri ve iş ortakları ile güven ve karşılıklı yarara dayalı güçlü sürekli ilişkiler kurma azmindedir. Faaliyet gösterdiği ülkelerde yasalara uygun davranıyor ve scrumhalf yönetim uygulamalarına bağlı hareket etmektedir.
+                                </p>
+							</div>
+						</div>
+						<div class="col-lg-4 col-md-6">
+							<div class="single-service">
+								<h4><span class="lnr lnr-diamond"></span>Tavsiye</h4>
+								<p>
+
 								</p>
 							</div>
 						</div>
 						<div class="col-lg-4 col-md-6">
 							<div class="single-service">
-								<h4><span class="lnr lnr-diamond"></span>Highly Recomended</h4>
+								<h4><span class="lnr lnr-bubble"></span>Olumlu Yorumlar</h4>
 								<p>
-									Usage of the Internet is becoming more common due to rapid advancement of technology and power.
-								</p>
-							</div>
-						</div>
-						<div class="col-lg-4 col-md-6">
-							<div class="single-service">
-								<h4><span class="lnr lnr-bubble"></span>Positive Reviews</h4>
-								<p>
-									Usage of the Internet is becoming more common due to rapid advancement of technology and power.
-								</p>
+                                    Kurulduğu günden bu yana koşulsuz Müşteri Memnuniyeti ilkesi doğrultusunda çalışmakta ve müşterilerimizin memnun kalmadığı tüm ürünlerde memnuniyetleri ön planda tutularak çalışılmaktadır.
+                                </p>
 							</div>
 						</div>
 					</div>
@@ -97,26 +100,18 @@
 				<div class="container-fluid">
 					<div class="row justify-content-center align-items-center">
 						<div class="col-lg-3 feat-img no-padding">
-							<img class="img-fluid" src="img/pages/f1.jpg" alt="">
+							<img class="img-fluid" src="{% static 'img/pages/f1.jpg'%}" alt="">
 						</div>
-						<div class="col-lg-3 no-padding feat-txt">
-							<h6 class="text-uppercase text-white">Basic & Common Repairs</h6>
-							<h1>Who we are</h1>
+						<div >
+							<h4 class="text-uppercase text-white">HAKKIMIZDA</h4>
 							<p>
-								Computer users and programmers have become so accustomed to using Windows, even for the changing capabilities and the appearances of the graphical.
+								{{ setting.aboutus|safe }}
 							</p>
 						</div>
 						<div class="col-lg-3 feat-img no-padding">
-							<img class="img-fluid" src="img/pages/f2.jpg" alt="">
+							<img class="img-fluid" src="{% static 'img/pages/f2.jpg'%}" alt="">
 						</div>
-						<div class="col-lg-3 no-padding feat-txt">
-							<h6 class="text-uppercase text-white">Basic & Common Repairs</h6>
-							<h1>What we do</h1>
-							<p>
-								Computer users and programmers have become so accustomed to using Windows, even for the changing capabilities and the appearances of the graphical.
-							</p>
-						</div>
-					</div>
+				</div>
 				</div>
 			</section>
 			<!-- End feature Area -->
@@ -135,7 +130,7 @@
 					<div class="row justify-content-center d-flex align-items-center">
 						<div class="col-md-3 single-team">
 						    <div class="thumb">
-						        <img class="img-fluid" src="img/pages/t1.jpg" alt="">
+						        <img class="img-fluid" src="/pages/t1.jpg" alt="">
 						        <div class="align-items-center justify-content-center d-flex">
 									<a href="#"><i class="fa fa-facebook"></i></a>
 									<a href="#"><i class="fa fa-twitter"></i></a>
@@ -149,7 +144,7 @@
 						</div>
 						<div class="col-md-3 single-team">
 						    <div class="thumb">
-						        <img class="img-fluid" src="img/pages/t2.jpg" alt="">
+						        <img class="img-fluid" src="{% static 'img/pages/t2.jpg'%}" alt="">
 						        <div class="align-items-center justify-content-center d-flex">
 									<a href="#"><i class="fa fa-facebook"></i></a>
 									<a href="#"><i class="fa fa-twitter"></i></a>
@@ -163,7 +158,7 @@
 						</div>
 						<div class="col-md-3 single-team">
 						    <div class="thumb">
-						        <img class="img-fluid" src="img/pages/t3.jpg" alt="">
+						        <img class="img-fluid" src="{% static 'img/pages/t3.jpg'%}" alt="">
 						        <div class="align-items-center justify-content-center d-flex">
 									<a href="#"><i class="fa fa-facebook"></i></a>
 									<a href="#"><i class="fa fa-twitter"></i></a>
@@ -177,7 +172,7 @@
 						</div>
 						<div class="col-md-3 single-team">
 						    <div class="thumb">
-						        <img class="img-fluid" src="img/pages/t4.jpg" alt="">
+						        <img class="img-fluid" src="{% static 'img/pages/t4.jpg'%}" alt="">
 						        <div class="align-items-center justify-content-center d-flex">
 									<a href="#"><i class="fa fa-facebook"></i></a>
 									<a href="#"><i class="fa fa-twitter"></i></a>
@@ -202,8 +197,8 @@
 					<div class="row d-flex justify-content-center">
 						<div class="menu-content col-lg-9">
 							<div class="title text-center">
-								<h1 class="mb-10 text-white">Join us today without any hesitation</h1>
-								<p class="text-white">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore  et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+								<h1 class="mb-10 text-white">Bize Katılın</h1>
+								<p class="text-white">Bakım, teknik destek ve işletim desteği hizmetleri, Müşterilerimizin tercihlerine göre, uzaktan bağlantı, telefonla destek, yerinde uzman bulundurma ya da çağrı üzerine uzman görevlendirme (uzman/gün) yöntemleriyle verilebilmektedir.</p>
 								<a class="primary-btn" href="#">I am a Candidate</a>
 								<a class="primary-btn" href="#">We are an Employer</a>
 							</div>
@@ -227,7 +222,7 @@
 					<div class="row">
 						<div class="active-review-carusel">
 							<div class="single-review">
-								<img src="img/r1.png" alt="">
+								<img src="{% static 'img/r1.png'%}" alt="">
 								<div class="title d-flex flex-row">
 									<h4>lorem ipusm</h4>
 									<div class="star">
@@ -243,7 +238,7 @@
 								</p>
 							</div>
 							<div class="single-review">
-								<img src="img/r2.png" alt="">
+								<img src="{% static 'img/r2.png'%}" alt="">
 								<div class="title d-flex flex-row">
 									<h4>lorem ipusm</h4>
 									<div class="star">
@@ -259,7 +254,7 @@
 								</p>
 							</div>
 							<div class="single-review">
-								<img src="img/r1.png" alt="">
+								<img src="{% static 'img/r1.png'%}" alt="">
 								<div class="title d-flex flex-row">
 									<h4>lorem ipusm</h4>
 									<div class="star">
@@ -275,7 +270,7 @@
 								</p>
 							</div>
 							<div class="single-review">
-								<img src="img/r2.png" alt="">
+								<img src="{% static 'img/r2.png'%}" alt="">
 								<div class="title d-flex flex-row">
 									<h4>lorem ipusm</h4>
 									<div class="star">
